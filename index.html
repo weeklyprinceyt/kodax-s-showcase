@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0a0d15">
+  <meta name="description" content="Kodax is an independent creator making Roblox clothing, Discord graphics and bots, and custom visual design.">
+  <title>Kodax — Creative Showcase</title>
+  <link rel="icon" href="Graphics/Kodax%20Studio%20%28Logo%29.png">
+  <link rel="stylesheet" href="styles.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="#home" aria-label="Kodax home"><span class="brand-mark" aria-hidden="true">K</span><span>Kodax<span class="brand-dot">.</span></span></a>
+      <nav aria-label="Main navigation"><a href="#work">Work</a><a href="#about">About</a></nav>
+      <a class="header-contact" href="https://discord.gg/gyW4WTj7KH" target="_blank" rel="noopener noreferrer">Discord <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+  <main id="home">
+    <section class="hero shell" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="line"></span> INDEPENDENT CREATOR</div>
+        <h1 id="hero-title">Hey, I’m <span>Kodax.</span></h1>
+        <p class="intro">I create visual designs and digital experiences for Roblox and Discord communities.</p>
+        <div class="hero-actions"><a class="primary" href="#work">Explore my work <span aria-hidden="true">↓</span></a><a class="secondary" href="https://discord.gg/gyW4WTj7KH" target="_blank" rel="noopener noreferrer">Join my Discord <span aria-hidden="true">↗</span></a></div>
+      </div>
+      <div class="portrait-panel" aria-label="Kodax creator profile">
+        <div class="panel-top"><span>CREATOR PROFILE</span><span class="panel-index">01 / 01</span></div>
+        <div class="portrait-wrap"><img src="profile.png" alt="Illustrated profile portrait of Kodax" width="340" height="340"></div>
+        <div class="panel-bottom"><div><strong>Kodax</strong><span>Designer &amp; developer</span></div><span class="spark" aria-hidden="true">✳</span></div>
+      </div>
+    </section>
+    <section class="stats shell" aria-label="Creator highlights">
+      <div><strong>3 years</strong><span>Design experience</span></div>
+      <div><strong>4 disciplines</strong><span>Clothing, graphics, GFX &amp; bots</span></div>
+      <div><strong>Roblox + Discord</strong><span>Community focused</span></div>
+    </section>
+    <section class="work shell" id="work" aria-labelledby="work-title">
+      <div class="section-heading"><div><div class="eyebrow"><span class="line"></span> PORTFOLIO</div><h2 id="work-title">Selected work<span class="brand-dot">.</span></h2></div><p>Explore projects by category. Select any image for a closer look.</p></div>
+      <p class="watermark-note">The banners and GFX feature the Kodax Studio watermark.</p>
+      <div class="filters" role="group" aria-label="Filter projects"><button class="active" data-filter="All" aria-pressed="true">All work</button><button data-filter="Clothing" aria-pressed="false">Roblox clothing</button><button data-filter="Graphics" aria-pressed="false">Graphics &amp; GFX</button><button data-filter="Development" aria-pressed="false">Discord bots</button></div>
+      <div class="project-grid" id="project-grid"></div>
+      <p class="sr-only" id="filter-status" aria-live="polite"></p>
+    </section>
+    <section class="about shell" id="about" aria-labelledby="about-title">
+      <div class="eyebrow"><span class="line"></span> ABOUT ME</div>
+      <h2 id="about-title">A little about Kodax<span class="brand-dot">.</span></h2>
+      <p>I’m a 15-year-old creator with three years of design experience. My work spans Roblox clothing, Discord banners, general graphics, GFX and custom Discord bots. I enjoy bringing community ideas to life through design and development.</p>
+      <a class="primary" href="https://discord.gg/gyW4WTj7KH" target="_blank" rel="noopener noreferrer">Visit the Discord server <span aria-hidden="true">↗</span></a>
+    </section>
+  </main>
+  <footer class="shell"><a class="brand" href="#home"><span class="brand-mark" aria-hidden="true">K</span><span>Kodax<span class="brand-dot">.</span></span></a><a href="#home">Back to top ↑</a></footer>
+  <dialog id="preview" aria-labelledby="preview-title"><div class="dialog-head"><div><span id="preview-category"></span><h2 id="preview-title"></h2></div><button id="close-preview" aria-label="Close preview">×</button></div><img id="preview-image" alt=""><div class="preview-controls" hidden><button id="previous-image">← Previous</button><span id="image-count" aria-live="polite"></span><button id="next-image">Next →</button></div></dialog>
+</body>
+</html>
