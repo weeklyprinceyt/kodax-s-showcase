@@ -10,7 +10,7 @@ const projects = [
   ] },
   { title: "CHP Uniform Collection", category: "Clothing", file: "Clothing/CHP_Showcase.png" },
   { title: "GSP Uniform Collection", category: "Clothing", file: "Clothing/GSP_Showcase.png" },
-  { title: "Puffer Jacket GFX", category: "Graphics", file: "Graphics/Screenshot 2026-12-24 155131.png" },
+  { title: "Forest GFX", category: "Graphics", file: "Graphics/Forest GFX.png" },
   { title: "Kodax Studio Information Banner", category: "Graphics", file: "Graphics/information.png" }
 ];
 const labels = { Clothing: "Roblox clothing", Graphics: "Graphics & GFX", Development: "Discord bots" };
