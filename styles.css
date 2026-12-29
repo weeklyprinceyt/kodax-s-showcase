@@ -98,7 +98,7 @@ h1{font-family:var(--display);font-size:clamp(52px,7.6vw,108px);line-height:1;le
 
 /* Marquee */
 .marquee{overflow:hidden;border-block:1px solid var(--border);background:rgba(255,255,255,.015);mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
-.marquee-track{display:flex;align-items:center;gap:34px;width:max-content;padding:20px 0;animation:scroll 30s linear infinite}
+.marquee-track{display:flex;align-items:center;gap:34px;width:max-content;padding:20px 34px 20px 0;animation:scroll 30s linear infinite}
 .marquee span{font-family:var(--display);font-size:clamp(18px,2.2vw,26px);font-weight:600;letter-spacing:-.5px;color:#c9d6ee}
 .marquee i{font-style:normal;color:var(--blue-2)}
 @keyframes scroll{to{transform:translateX(-50%)}}

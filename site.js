@@ -48,8 +48,12 @@ const sectionObserver = new IntersectionObserver(entries => {
 const revealObserver = new IntersectionObserver(entries => {
   entries.forEach(entry => {
     if (!entry.isIntersecting) return;
-    entry.target.classList.add("in");
-    revealObserver.unobserve(entry.target);
+    const el = entry.target;
+    el.classList.add("in");
+    revealObserver.unobserve(el);
+    const done = () => { el.removeAttribute("data-reveal"); el.classList.remove("in"); el.style.removeProperty("--d"); };
+    if (reduceMotion) done();
+    else setTimeout(done, 1000 + parseFloat(el.style.getPropertyValue("--d") || 0) * 1000);
     const counter = entry.target.querySelector("[data-count]");
     if (counter) countUp(counter);
   });
